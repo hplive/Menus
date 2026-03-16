@@ -1,0 +1,118 @@
+{
+  "nav": { "features": "Funktionen", "pricing": "Preise", "login": "Anmelden", "signup": "Kostenlos starten", "dashboard": "Dashboard" },
+  "hero": {
+    "badge": "Die moderne Menü-Plattform",
+    "title": "Ihre Speisekarte,",
+    "titleAccent": "wunderschön digital",
+    "description": "Erstellen Sie in Minuten atemberaubende digitale Speisekarten für Ihr Café oder Restaurant. Mit QR-Code teilen. Alles in Echtzeit aktuell halten.",
+    "cta": "Kostenlos starten",
+    "ctaSecondary": "Demo ansehen",
+    "trustedBy": "Von Restaurants in ganz Europa genutzt"
+  },
+  "features": {
+    "title": "Alles was Sie brauchen",
+    "subtitle": "Eine vollständige Plattform zur Verwaltung und Weitergabe der Speisekarte Ihres Restaurants",
+    "qr": { "title": "QR-Code bereit", "desc": "Sofort einen QR-Code generieren. Kunden scannen und sehen Ihre Speisekarte." },
+    "multilang": { "title": "Mehrsprachig", "desc": "Zeigen Sie Ihre Speisekarte in 6 Sprachen an. Internationale Gäste bedienen." },
+    "realtime": { "title": "Echtzeit-Updates", "desc": "Preise und Gerichte sofort aktualisieren. Kein Nachdrucken erforderlich." },
+    "analytics": { "title": "Analysen", "desc": "Verstehen, was Ihre Gäste am meisten ansehen. Datengetriebene Entscheidungen." },
+    "mobile": { "title": "Mobile First", "desc": "Schön auf jedem Gerät. Ihre Gäste werden das Erlebnis lieben." },
+    "brand": { "title": "Ihr Branding", "desc": "Farben, Schriften und Logo anpassen, um zur Identität Ihres Restaurants zu passen." }
+  },
+  "pricing": {
+    "title": "Einfache, transparente Preise",
+    "subtitle": "Kostenlos starten, upgraden wenn Sie wachsen",
+    "monthly": "Monatlich",
+    "yearly": "Jährlich",
+    "savePercent": "20% sparen",
+    "free": {
+      "name": "Kostenlos",
+      "price": "€0",
+      "period": "/Monat",
+      "description": "Perfekt zum Einstieg",
+      "cta": "Kostenlos starten",
+      "features": ["1 digitale Speisekarte", "Bis zu 20 Gerichte", "QR-Code-Generierung", "Grundlegende Anpassung", "6 Sprachen unterstützt", "Mobilfreundlich"]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "€29",
+      "priceYearly": "€23",
+      "period": "/Monat",
+      "description": "Für wachsende Restaurants",
+      "cta": "Pro-Testversion starten",
+      "badge": "Beliebteste",
+      "features": ["Unbegrenzte Speisekarten", "Unbegrenzte Gerichte", "Benutzerdefinierter QR mit Logo", "Vollständige Branding-Kontrolle", "Analysen & Einblicke", "Prioritäts-Support", "Benutzerdefinierte Domain", "Menufy-Branding entfernen"]
+    }
+  },
+  "auth": {
+    "login": { "title": "Willkommen zurück", "subtitle": "Melden Sie sich bei Ihrem Menufy-Konto an", "email": "E-Mail-Adresse", "password": "Passwort", "forgot": "Passwort vergessen?", "submit": "Anmelden", "noAccount": "Kein Konto?", "signup": "Registrieren" },
+    "register": { "title": "Konto erstellen", "subtitle": "Starten Sie Ihre 14-tägige Pro-Testversion", "name": "Vollständiger Name", "restaurant": "Restaurantname", "email": "E-Mail-Adresse", "password": "Passwort", "submit": "Konto erstellen", "hasAccount": "Bereits ein Konto?", "login": "Anmelden", "terms": "Mit der Registrierung stimmen Sie unseren AGB und Datenschutzrichtlinien zu" }
+  },
+  "dashboard": {
+    "overview": "Übersicht",
+    "menus": "Speisekarten",
+    "analytics": "Analysen",
+    "settings": "Einstellungen",
+    "upgrade": "Auf Pro upgraden",
+    "welcome": "Willkommen zurück",
+    "stats": { "totalViews": "Gesamtaufrufe", "activeMenus": "Aktive Speisekarten", "items": "Speisekarteneinträge", "scanToday": "Scans heute" },
+    "recentActivity": "Letzte Aktivität",
+    "quickActions": "Schnellaktionen",
+    "createMenu": "Neue Speisekarte erstellen",
+    "viewPublic": "Öffentliche Speisekarte ansehen",
+    "downloadQR": "QR-Code herunterladen",
+    "freePlanBanner": "Sie nutzen den kostenlosen Plan. Upgraden Sie auf Pro, um unbegrenzte Speisekarten, Analysen und benutzerdefinierte QR-Codes freizuschalten.",
+    "upgradeCta": "Jetzt upgraden"
+  },
+  "menus": {
+    "title": "Ihre Speisekarten",
+    "newMenu": "Neue Speisekarte",
+    "empty": "Noch keine Speisekarten",
+    "emptyDesc": "Erstellen Sie Ihre erste digitale Speisekarte und teilen Sie sie mit Ihren Gästen.",
+    "items": "Gerichte",
+    "categories": "Kategorien",
+    "active": "Aktiv",
+    "inactive": "Inaktiv",
+    "edit": "Bearbeiten",
+    "preview": "Vorschau",
+    "delete": "Löschen",
+    "share": "Teilen",
+    "editor": {
+      "menuName": "Name der Speisekarte",
+      "description": "Beschreibung",
+      "addCategory": "Kategorie hinzufügen",
+      "addItem": "Gericht hinzufügen",
+      "categoryName": "Kategoriename",
+      "itemName": "Gerichtname",
+      "itemDesc": "Beschreibung (optional)",
+      "itemPrice": "Preis",
+      "itemImage": "Bild-URL (optional)",
+      "save": "Änderungen speichern",
+      "saving": "Wird gespeichert...",
+      "saved": "Gespeichert!",
+      "allergens": "Allergene",
+      "tags": { "vegan": "Vegan", "vegetarian": "Vegetarisch", "glutenFree": "Glutenfrei", "spicy": "Scharf", "new": "Neu", "popular": "Beliebt" }
+    }
+  },
+  "analytics": {
+    "title": "Analysen",
+    "subtitle": "Verstehen Sie die Leistung Ihrer Speisekarte",
+    "proRequired": "Analysen sind eine Pro-Funktion",
+    "proDesc": "Upgraden Sie auf Pro, um detaillierte Analysen über Speisekartenaufrufe, beliebteste Gerichte und Kundenverhalten zu sehen.",
+    "views": "Speisekartenaufrufe",
+    "scans": "QR-Scans",
+    "topItems": "Meistgesehene Gerichte",
+    "viewsByDay": "Aufrufe nach Tag",
+    "viewsByHour": "Aufrufe nach Stunde",
+    "period": { "7d": "7 Tage", "30d": "30 Tage", "90d": "90 Tage" }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "restaurant": { "title": "Restaurantdetails", "name": "Restaurantname", "description": "Beschreibung", "phone": "Telefonnummer", "address": "Adresse", "website": "Website", "save": "Änderungen speichern" },
+    "appearance": { "title": "Erscheinungsbild", "primaryColor": "Primärfarbe", "logo": "Logo-URL", "theme": "Thema", "light": "Hell", "dark": "Dunkel" },
+    "plan": { "title": "Plan & Abrechnung", "current": "Aktueller Plan", "free": "Kostenlos", "pro": "Pro", "upgrade": "Auf Pro upgraden", "manage": "Abrechnung verwalten" },
+    "danger": { "title": "Gefahrenzone", "delete": "Konto löschen", "deleteDesc": "Löschen Sie dauerhaft Ihr Konto und alle Daten" }
+  },
+  "menu": { "poweredBy": "Unterstützt von Menufy", "search": "Speisekarte durchsuchen...", "allCategories": "Alle", "noResults": "Keine Ergebnisse", "allergens": "Allergene", "addToFavorites": "Zu Favoriten hinzufügen" },
+  "footer": { "tagline": "Schöne digitale Speisekarten für Restaurants und Cafés.", "product": "Produkt", "company": "Unternehmen", "legal": "Rechtliches", "features": "Funktionen", "pricing": "Preise", "changelog": "Neuerungen", "about": "Über uns", "blog": "Blog", "careers": "Karriere", "privacy": "Datenschutz", "terms": "AGB", "cookies": "Cookies", "rights": "Alle Rechte vorbehalten." }
+}

@@ -1,0 +1,166 @@
+{
+  "nav": {
+    "features": "Funcionalidades",
+    "pricing": "Preços",
+    "login": "Entrar",
+    "signup": "Começar grátis",
+    "dashboard": "Painel"
+  },
+  "hero": {
+    "badge": "A plataforma de cardápios moderna",
+    "title": "Seu cardápio,",
+    "titleAccent": "lindamente digital",
+    "description": "Crie cardápios digitais deslumbrantes para o seu café ou restaurante em minutos. Compartilhe com um QR code. Mantenha tudo atualizado em tempo real.",
+    "cta": "Começar gratuitamente",
+    "ctaSecondary": "Ver demonstração",
+    "trustedBy": "Usado por restaurantes em toda a Europa"
+  },
+  "features": {
+    "title": "Tudo que você precisa",
+    "subtitle": "Uma plataforma completa para gerenciar e compartilhar o cardápio do seu restaurante",
+    "qr": { "title": "Pronto para QR Code", "desc": "Gere um QR code instantaneamente. Os clientes escaneiam e veem seu cardápio." },
+    "multilang": { "title": "Multilíngue", "desc": "Exiba seu cardápio em 6 idiomas. Atenda clientes internacionais." },
+    "realtime": { "title": "Atualizações em Tempo Real", "desc": "Atualize preços e itens instantaneamente. Sem necessidade de reimprimir." },
+    "analytics": { "title": "Analytics", "desc": "Entenda o que seus clientes mais consultam. Decisões baseadas em dados." },
+    "mobile": { "title": "Mobile First", "desc": "Bonito em todos os dispositivos. Seus clientes vão adorar a experiência." },
+    "brand": { "title": "Sua Marca", "desc": "Personalize cores, fontes e logo para combinar com a identidade do seu restaurante." }
+  },
+  "pricing": {
+    "title": "Preços simples e transparentes",
+    "subtitle": "Comece grátis, atualize quando crescer",
+    "monthly": "Mensal",
+    "yearly": "Anual",
+    "savePercent": "Economize 20%",
+    "free": {
+      "name": "Gratuito",
+      "price": "€0",
+      "period": "/mês",
+      "description": "Perfeito para começar",
+      "cta": "Começar gratuitamente",
+      "features": ["1 cardápio digital", "Até 20 itens", "Geração de QR code", "Personalização básica", "6 idiomas suportados", "Compatível com mobile"]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "€29",
+      "priceYearly": "€23",
+      "period": "/mês",
+      "description": "Para restaurantes em crescimento",
+      "cta": "Iniciar teste Pro",
+      "badge": "Mais popular",
+      "features": ["Cardápios ilimitados", "Itens ilimitados", "QR code personalizado com logo", "Controle total de branding", "Analytics e insights", "Suporte prioritário", "Domínio personalizado", "Remover marca Menufy"]
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Bem-vindo de volta",
+      "subtitle": "Entre na sua conta Menufy",
+      "email": "Endereço de e-mail",
+      "password": "Senha",
+      "forgot": "Esqueceu a senha?",
+      "submit": "Entrar",
+      "noAccount": "Não tem conta?",
+      "signup": "Cadastre-se"
+    },
+    "register": {
+      "title": "Crie sua conta",
+      "subtitle": "Inicie seu teste Pro de 14 dias",
+      "name": "Nome completo",
+      "restaurant": "Nome do restaurante",
+      "email": "Endereço de e-mail",
+      "password": "Senha",
+      "submit": "Criar conta",
+      "hasAccount": "Já tem conta?",
+      "login": "Entrar",
+      "terms": "Ao se cadastrar, você concorda com nossos Termos e Política de Privacidade"
+    }
+  },
+  "dashboard": {
+    "overview": "Visão geral",
+    "menus": "Cardápios",
+    "analytics": "Analytics",
+    "settings": "Configurações",
+    "upgrade": "Upgrade para Pro",
+    "welcome": "Bem-vindo de volta",
+    "stats": { "totalViews": "Total de visualizações", "activeMenus": "Cardápios ativos", "items": "Itens no cardápio", "scanToday": "Scans hoje" },
+    "recentActivity": "Atividade recente",
+    "quickActions": "Ações rápidas",
+    "createMenu": "Criar novo cardápio",
+    "viewPublic": "Ver cardápio público",
+    "downloadQR": "Baixar QR code",
+    "freePlanBanner": "Você está no plano Gratuito. Faça upgrade para Pro para desbloquear cardápios ilimitados, analytics e QR codes personalizados.",
+    "upgradeCta": "Fazer upgrade agora"
+  },
+  "menus": {
+    "title": "Seus cardápios",
+    "newMenu": "Novo cardápio",
+    "empty": "Nenhum cardápio ainda",
+    "emptyDesc": "Crie seu primeiro cardápio digital e compartilhe com seus clientes.",
+    "items": "itens",
+    "categories": "categorias",
+    "active": "Ativo",
+    "inactive": "Inativo",
+    "edit": "Editar",
+    "preview": "Visualizar",
+    "delete": "Excluir",
+    "share": "Compartilhar",
+    "editor": {
+      "menuName": "Nome do cardápio",
+      "description": "Descrição",
+      "addCategory": "Adicionar categoria",
+      "addItem": "Adicionar item",
+      "categoryName": "Nome da categoria",
+      "itemName": "Nome do item",
+      "itemDesc": "Descrição (opcional)",
+      "itemPrice": "Preço",
+      "itemImage": "URL da imagem (opcional)",
+      "save": "Salvar alterações",
+      "saving": "Salvando...",
+      "saved": "Salvo!",
+      "allergens": "Alérgenos",
+      "tags": { "vegan": "Vegano", "vegetarian": "Vegetariano", "glutenFree": "Sem glúten", "spicy": "Picante", "new": "Novo", "popular": "Popular" }
+    }
+  },
+  "analytics": {
+    "title": "Analytics",
+    "subtitle": "Entenda o desempenho do seu cardápio",
+    "proRequired": "Analytics é uma funcionalidade Pro",
+    "proDesc": "Faça upgrade para Pro para ver analytics detalhados sobre as visualizações do seu cardápio, itens mais populares e comportamento dos clientes.",
+    "views": "Visualizações do cardápio",
+    "scans": "Scans de QR",
+    "topItems": "Itens mais vistos",
+    "viewsByDay": "Visualizações por dia",
+    "viewsByHour": "Visualizações por hora",
+    "period": { "7d": "7 dias", "30d": "30 dias", "90d": "90 dias" }
+  },
+  "settings": {
+    "title": "Configurações",
+    "restaurant": { "title": "Detalhes do restaurante", "name": "Nome do restaurante", "description": "Descrição", "phone": "Número de telefone", "address": "Endereço", "website": "Site", "save": "Salvar alterações" },
+    "appearance": { "title": "Aparência", "primaryColor": "Cor principal", "logo": "URL do logo", "theme": "Tema", "light": "Claro", "dark": "Escuro" },
+    "plan": { "title": "Plano e faturamento", "current": "Plano atual", "free": "Gratuito", "pro": "Pro", "upgrade": "Upgrade para Pro", "manage": "Gerenciar faturamento" },
+    "danger": { "title": "Zona de perigo", "delete": "Excluir conta", "deleteDesc": "Exclua permanentemente sua conta e todos os dados" }
+  },
+  "menu": {
+    "poweredBy": "Powered by Menufy",
+    "search": "Pesquisar no cardápio...",
+    "allCategories": "Todos",
+    "noResults": "Nenhum item encontrado",
+    "allergens": "Alérgenos",
+    "addToFavorites": "Salvar nos favoritos"
+  },
+  "footer": {
+    "tagline": "Cardápios digitais bonitos para restaurantes e cafés.",
+    "product": "Produto",
+    "company": "Empresa",
+    "legal": "Legal",
+    "features": "Funcionalidades",
+    "pricing": "Preços",
+    "changelog": "Novidades",
+    "about": "Sobre nós",
+    "blog": "Blog",
+    "careers": "Carreiras",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "cookies": "Cookies",
+    "rights": "Todos os direitos reservados."
+  }
+}

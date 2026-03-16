@@ -1,0 +1,118 @@
+{
+  "nav": { "features": "Funciones", "pricing": "Precios", "login": "Iniciar sesión", "signup": "Empezar gratis", "dashboard": "Panel" },
+  "hero": {
+    "badge": "La plataforma de menús moderna",
+    "title": "Tu menú,",
+    "titleAccent": "bellamente digital",
+    "description": "Crea menús digitales impresionantes para tu café o restaurante en minutos. Comparte con un código QR. Mantén todo actualizado en tiempo real.",
+    "cta": "Empezar gratis",
+    "ctaSecondary": "Ver demo",
+    "trustedBy": "Usado por restaurantes en toda Europa"
+  },
+  "features": {
+    "title": "Todo lo que necesitas",
+    "subtitle": "Una plataforma completa para gestionar y compartir el menú de tu restaurante",
+    "qr": { "title": "Listo para QR", "desc": "Genera un código QR al instante. Los clientes escanean y ven tu menú." },
+    "multilang": { "title": "Multilingüe", "desc": "Muestra tu menú en 6 idiomas. Sirve a clientes internacionales." },
+    "realtime": { "title": "Actualizaciones en tiempo real", "desc": "Actualiza precios y artículos al instante. Sin necesidad de reimprimir." },
+    "analytics": { "title": "Analíticas", "desc": "Entiende qué consultan más tus clientes. Decisiones basadas en datos." },
+    "mobile": { "title": "Mobile First", "desc": "Hermoso en todos los dispositivos. Tus clientes adorarán la experiencia." },
+    "brand": { "title": "Tu marca", "desc": "Personaliza colores, fuentes y logo para que coincida con tu identidad." }
+  },
+  "pricing": {
+    "title": "Precios simples y transparentes",
+    "subtitle": "Empieza gratis, actualiza cuando crezcas",
+    "monthly": "Mensual",
+    "yearly": "Anual",
+    "savePercent": "Ahorra 20%",
+    "free": {
+      "name": "Gratis",
+      "price": "€0",
+      "period": "/mes",
+      "description": "Perfecto para empezar",
+      "cta": "Empezar gratis",
+      "features": ["1 menú digital", "Hasta 20 artículos", "Generación de código QR", "Personalización básica", "6 idiomas soportados", "Compatible con móvil"]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "€29",
+      "priceYearly": "€23",
+      "period": "/mes",
+      "description": "Para restaurantes en crecimiento",
+      "cta": "Iniciar prueba Pro",
+      "badge": "Más popular",
+      "features": ["Menús ilimitados", "Artículos ilimitados", "QR personalizado con logo", "Control total de branding", "Analíticas e insights", "Soporte prioritario", "Dominio personalizado", "Eliminar marca Menufy"]
+    }
+  },
+  "auth": {
+    "login": { "title": "Bienvenido de nuevo", "subtitle": "Inicia sesión en tu cuenta Menufy", "email": "Dirección de correo", "password": "Contraseña", "forgot": "¿Olvidaste tu contraseña?", "submit": "Iniciar sesión", "noAccount": "¿No tienes cuenta?", "signup": "Regístrate" },
+    "register": { "title": "Crea tu cuenta", "subtitle": "Inicia tu prueba Pro de 14 días", "name": "Nombre completo", "restaurant": "Nombre del restaurante", "email": "Dirección de correo", "password": "Contraseña", "submit": "Crear cuenta", "hasAccount": "¿Ya tienes cuenta?", "login": "Iniciar sesión", "terms": "Al registrarte, aceptas nuestros Términos y Política de Privacidad" }
+  },
+  "dashboard": {
+    "overview": "Resumen",
+    "menus": "Menús",
+    "analytics": "Analíticas",
+    "settings": "Configuración",
+    "upgrade": "Actualizar a Pro",
+    "welcome": "Bienvenido de nuevo",
+    "stats": { "totalViews": "Vistas totales", "activeMenus": "Menús activos", "items": "Artículos en menú", "scanToday": "Escaneos hoy" },
+    "recentActivity": "Actividad reciente",
+    "quickActions": "Acciones rápidas",
+    "createMenu": "Crear nuevo menú",
+    "viewPublic": "Ver menú público",
+    "downloadQR": "Descargar código QR",
+    "freePlanBanner": "Estás en el plan Gratis. Actualiza a Pro para desbloquear menús ilimitados, analíticas y códigos QR personalizados.",
+    "upgradeCta": "Actualizar ahora"
+  },
+  "menus": {
+    "title": "Tus menús",
+    "newMenu": "Nuevo menú",
+    "empty": "Sin menús aún",
+    "emptyDesc": "Crea tu primer menú digital y compártelo con tus clientes.",
+    "items": "artículos",
+    "categories": "categorías",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "edit": "Editar",
+    "preview": "Vista previa",
+    "delete": "Eliminar",
+    "share": "Compartir",
+    "editor": {
+      "menuName": "Nombre del menú",
+      "description": "Descripción",
+      "addCategory": "Añadir categoría",
+      "addItem": "Añadir artículo",
+      "categoryName": "Nombre de la categoría",
+      "itemName": "Nombre del artículo",
+      "itemDesc": "Descripción (opcional)",
+      "itemPrice": "Precio",
+      "itemImage": "URL de imagen (opcional)",
+      "save": "Guardar cambios",
+      "saving": "Guardando...",
+      "saved": "¡Guardado!",
+      "allergens": "Alérgenos",
+      "tags": { "vegan": "Vegano", "vegetarian": "Vegetariano", "glutenFree": "Sin gluten", "spicy": "Picante", "new": "Nuevo", "popular": "Popular" }
+    }
+  },
+  "analytics": {
+    "title": "Analíticas",
+    "subtitle": "Entiende el rendimiento de tu menú",
+    "proRequired": "Las analíticas son una función Pro",
+    "proDesc": "Actualiza a Pro para ver analíticas detalladas sobre las vistas de tu menú, artículos más populares y comportamiento de clientes.",
+    "views": "Vistas del menú",
+    "scans": "Escaneos QR",
+    "topItems": "Artículos más vistos",
+    "viewsByDay": "Vistas por día",
+    "viewsByHour": "Vistas por hora",
+    "period": { "7d": "7 días", "30d": "30 días", "90d": "90 días" }
+  },
+  "settings": {
+    "title": "Configuración",
+    "restaurant": { "title": "Detalles del restaurante", "name": "Nombre del restaurante", "description": "Descripción", "phone": "Número de teléfono", "address": "Dirección", "website": "Sitio web", "save": "Guardar cambios" },
+    "appearance": { "title": "Apariencia", "primaryColor": "Color principal", "logo": "URL del logo", "theme": "Tema", "light": "Claro", "dark": "Oscuro" },
+    "plan": { "title": "Plan y facturación", "current": "Plan actual", "free": "Gratis", "pro": "Pro", "upgrade": "Actualizar a Pro", "manage": "Gestionar facturación" },
+    "danger": { "title": "Zona de peligro", "delete": "Eliminar cuenta", "deleteDesc": "Elimina permanentemente tu cuenta y todos los datos" }
+  },
+  "menu": { "poweredBy": "Powered by Menufy", "search": "Buscar en el menú...", "allCategories": "Todos", "noResults": "Sin resultados", "allergens": "Alérgenos", "addToFavorites": "Guardar en favoritos" },
+  "footer": { "tagline": "Menús digitales bonitos para restaurantes y cafés.", "product": "Producto", "company": "Empresa", "legal": "Legal", "features": "Funciones", "pricing": "Precios", "changelog": "Novedades", "about": "Sobre nosotros", "blog": "Blog", "careers": "Empleo", "privacy": "Privacidad", "terms": "Términos", "cookies": "Cookies", "rights": "Todos los derechos reservados." }
+}
